@@ -36,7 +36,7 @@ cd examples/ch01-grep-vs-index
 | Part | Chapter | Example |
 |---|---|---|
 | **I. Search Fundamentals** | 1. What Is a Search Engine, Really? | [`ch01-grep-vs-index`](https://github.com/scalingsearch/examples/tree/main/ch01-grep-vs-index): an inverted index with BM25 scoring, benchmarked against grep and ripgrep |
-| | 2. Data Structures for Search | Coming soon |
+| | 2. Data Structures for Search | [`ch02-hnsw`](https://github.com/scalingsearch/examples/tree/main/ch02-hnsw): an HNSW vector index from scratch, with the recall-vs-speed trade-off measured against exact search |
 | | 3. Document Ingestion and Indexing Pipelines | Coming soon |
 | | 4. Segment Files and Storage Models | Coming soon |
 | | 5. Query Execution and Scoring | Coming soon |
